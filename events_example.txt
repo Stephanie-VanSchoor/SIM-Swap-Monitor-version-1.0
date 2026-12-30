@@ -1,0 +1,4 @@
+# Exemple facultatif — remplacez par vos propres faits, sans données sensibles.
+# Date/heure|TYPE|description
+2026-12-28 14:10|CALL_DROPPED|Appel interrompu pendant la conversation
+2026-12-29 09:00|NETWORK_LOSS|Perte de reseau pendant quelques minutes
